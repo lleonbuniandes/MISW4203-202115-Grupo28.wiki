@@ -1,5 +1,5 @@
 ##### Tabla de Contenido
-[Inception](#Inception)  
-[Sprint 1](#Sprint1)  
-[Sprint 2](#Sprint2)  
-[Sprint 3](#Sprint3)  
+[Inception](Inception)  
+[Sprint 1](Sprint-1)  
+[Sprint 2](Sprint-2)  
+[Sprint 3](Sprint-3)  
