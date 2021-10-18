@@ -1,5 +1,5 @@
-| **Proyecto** | Vinilos||
-|-|-|-|
+| **Proyecto** | Vinilos|
+|-|-|
 | **Grupo** | Grupo 28  |
 | **Integrantes** | **Nombre** | 
 |1| Christian Loza Peralta | 
