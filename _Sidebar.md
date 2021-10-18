@@ -5,5 +5,3 @@
     * [Ejemplo](Ejemplo)
   * [Sprint2](Sprint-2)
   * [Sprint3](Sprint-3)
-  * Actas
-    * [Acta1](Acta1)
