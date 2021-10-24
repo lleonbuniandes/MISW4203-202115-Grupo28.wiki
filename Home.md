@@ -20,6 +20,3 @@
 Historia de usuario - HU - Historias a desarrollar durante el proyecto
 Task - HUXX-TXX- Tareas pertenecientes a una historias de usuario
 
-## Prototipo navegable
-
-https://www.figma.com/proto/uGqGH4kOtKaYnpZVz1VdWK/Vinilos?node-id=1%3A2&scaling=scale-down&page-id=0%3A1
