@@ -1,3 +1,9 @@
+## Definición de PHU
+
+23 Octubre 2021
+
+El equipo se reunio para la asignación de PHUs a las historias del backlog, se utiliza la técnica Planning Poker donde todos votaron la historia que podría ser mas difícil, asignándole una puntuación de 5. Las siguientes historias se asignan con números menores ya que tienen un menor grado de dificultad. Se utiliza la secuencia Fibonacci para asignar los PHUs de las historias.
+
 ## Backlog
 
 | **Id** | **Nombre** | **Descripcion** | **Puntos de Historia de usuario** |
