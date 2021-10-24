@@ -3,10 +3,19 @@
 | **Id** | **Nombre** | **Descripcion** | **Puntos de Historia de usuario** |
 |-|-|-|-|
 | HU01   | consultar catálogo de álbumes | Como usuario Visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | 3 |
-| HU01-T01 |  Revisión del servicio de albumes | | |
+| HU01-T01 | Revisar servicio consultar listado de albumes | | 
+| HU01-T02 | Creación de vista de albumes | |
+| HU01-T03 | Consumir servicio de albumes   | | 
+| HU01-T04 | Crear modelo para presentar listado de albumes  | | 
+| HU01-T05 | Creacion de pruebas unitarias | | |
+| HU01-T06 | Realizar pruebas funcionales del listado de albumes | | |
 | HU02  |  consultar la información detallada de un álbum  | Como usuario visitante quiero ver el detalle de un álbum para ampliar la informacion sobre el | 3 |
-| HU02-T01 | Creación de vista de detalle album | | |
-| HU02-T02 | Navegación de vistas | | |
+| HU02-T01 | Revisar servicio consultar detalle de un album | | 
+| HU02-T02 | Creación de vista de detalle de un album | |
+| HU02-T03 | Consumir servicio de detalle de un album   | | 
+| HU02-T04 | Crear modelo para presentar el detalle de un album  | | 
+| HU02-T05 | Creacion de pruebas unitarias | | |
+| HU02-T06 | Realizar pruebas funcionales del detalle de un album | | |
 | HU03 | Consultar el listado de artistas | Como Coleccionista quiero consultar el listado de artistas | 3 |
 | HU03-T01 | Revisión del servicio de artistas | | 
 | HU03-T02 | Creación de la vista de artistas | |
@@ -57,3 +66,12 @@
 | HU08-T08 | Crear botón asociar canción | | |
 | HU08-T09 | Crear notificaciones | | |
 | HU08-T10 | Crear y ejecutar pruebas | | |
+| HU16 | Creacion de menu usuario | Como usuario invitado quiero visaualizar las opciones permitidas para interactuar con la aplicacion | 2 |
+| HU16-T01 | Creacion de las opciones permitidas para este usuario | | 
+| HU16-T02 | Modificar el estilo para identificar el usuario que ingreso | | 
+| HU16-T03 | Creacion de los botones que permitan volver e identificar el tipo de usuario en la aplicacion | | 
+| HU17 | Creacion de menu coleccionista | Como coleccionista quiero visualizar las opciones permitidas para interactuar con la aplicacion | 2 |
+| HU17-T01 | Creacion de las opcion crear album | | 
+| HU17-T02 | Creacion de las opcion asociar track | | 
+| HU17-T03 | Modificar el estilo para identificar el usuario que ingreso | | 
+| HU17-T04 | Creacion de los botones que permitan volver e identificar el tipo de usuario en la aplicacion | | 
