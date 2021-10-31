@@ -1,16 +1,22 @@
 ## Acta de reunión de Equipo 28. 25 Octubre reunion 3
 El documento queda accesible para cualquiera con cuenta uniandes
+
 [Link al acta](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EX2OBnYyfNJHqJyJ7sIL4T0BnuKGE0lJA6S191UgTDUong?e=k08vAD)
+
 [Link al acta descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7449723/Acta.de.Reunion.de.Grupo.28.-.reunion.3.docx)
 
 ## Estrategia de pruebas
 El documento queda accesible para cualquiera con cuenta uniandes
+
 [Link estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EdGFqmPtNOxBmTgpOEEnPPABYD78J3TRL-lf1ps82AFgyA?e=a6nSG3)
-[Link estrategia descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7449725/EstrategiaDePruebas.docx)
+
+[Link estrategia de pruebas descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7449725/EstrategiaDePruebas.docx)
 
 ## Artefactos de pruebas
 El documento queda accesible para cualquiera con cuenta uniandes
+
 [Link artefactos de prueba](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EU2A0YG6ETxAmuLkpD9nVwABaCu58aovwVyaJZkGpaJhzA?e=1YDcgg)
+
 [Link artefactos de prueba descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7449728/Artefactos.de.prueba.docx)
 
 
