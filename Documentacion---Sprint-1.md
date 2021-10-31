@@ -5,6 +5,13 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 [Link al acta descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7449723/Acta.de.Reunion.de.Grupo.28.-.reunion.3.docx)
 
+## Diseño arquitectonico
+El documento queda accesible para cualquiera con cuenta uniandes
+
+[Diseño arquitectonico](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EZRh3Gvh_BxKqLgScE6OXncB9bVim7MzuTvlrJ2-Obw35w?e=2KaBLx)
+
+[Diseño arquitectonico descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7449742/Diseno.arquitectonico.docx)
+
 ## Estrategia de pruebas
 El documento queda accesible para cualquiera con cuenta uniandes
 
@@ -18,5 +25,7 @@ El documento queda accesible para cualquiera con cuenta uniandes
 [Link artefactos de prueba](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EU2A0YG6ETxAmuLkpD9nVwABaCu58aovwVyaJZkGpaJhzA?e=1YDcgg)
 
 [Link artefactos de prueba descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7449728/Artefactos.de.prueba.docx)
+
+
 
 
