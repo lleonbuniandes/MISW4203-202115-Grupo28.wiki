@@ -26,6 +26,8 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 [Link artefactos de prueba descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7449728/Artefactos.de.prueba.docx)
 
+## Retrospectiva
+[Retrospectiva miro](https://miro.com/app/board/o9J_lmwCRd8=/?invite_link_id=738722774971)
 
 
 
