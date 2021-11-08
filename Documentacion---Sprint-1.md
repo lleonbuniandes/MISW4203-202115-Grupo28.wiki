@@ -1,6 +1,10 @@
 ## Acta de reunión de Equipo 28. 01 noviembre reunión 4
 El documento queda accesible para cualquiera con cuenta uniandes
 
+
+# APK
+[Link APK]{https://uniandes-my.sharepoint.com/:u:/r/personal/c_loza_uniandes_edu_co/Documents/ingenier%C3%ADa-aplicaciones%20m%C3%B3viles/Sprint%201/app-debug.apk?csf=1&web=1&e=ffQ5gj}
+
 [Link al acta](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EdwC9s4YnaJKkFrVZboIEBgBWpn0nckQopXZHUpDNLv2tg?e=dlK2li)
 
 [Link al acta descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7493889/Acta.de.Reunion.de.Grupo.28.-.reunion.4.docx)
