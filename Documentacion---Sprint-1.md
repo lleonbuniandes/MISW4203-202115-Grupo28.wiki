@@ -1,16 +1,24 @@
-## Acta de reunión de Equipo 28. 25 Octubre reunion 3
+## Acta de reunión de Equipo 28. 01 noviembre reunión 4
+El documento queda accesible para cualquiera con cuenta uniandes
+
+[Link al acta](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EdwC9s4YnaJKkFrVZboIEBgBWpn0nckQopXZHUpDNLv2tg?e=dlK2li)
+
+[Link al acta descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7493889/Acta.de.Reunion.de.Grupo.28.-.reunion.4.docx)
+
+
+## Acta de reunión de Equipo 28. 25 octubre reunión 3
 El documento queda accesible para cualquiera con cuenta uniandes
 
 [Link al acta](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EX2OBnYyfNJHqJyJ7sIL4T0BnuKGE0lJA6S191UgTDUong?e=k08vAD)
 
 [Link al acta descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7449723/Acta.de.Reunion.de.Grupo.28.-.reunion.3.docx)
 
-## Diseño arquitectonico
+## Diseño arquitectónico
 El documento queda accesible para cualquiera con cuenta uniandes
 
-[Diseño arquitectonico](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EZRh3Gvh_BxKqLgScE6OXncB9bVim7MzuTvlrJ2-Obw35w?e=2KaBLx)
+[Diseño arquitectónico](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EZRh3Gvh_BxKqLgScE6OXncB9bVim7MzuTvlrJ2-Obw35w?e=2KaBLx)
 
-[Diseño arquitectonico descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7449742/Diseno.arquitectonico.docx)
+[Diseño arquitectónico descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7449742/Diseno.arquitectonico.docx)
 
 ## Estrategia de pruebas
 El documento queda accesible para cualquiera con cuenta uniandes
