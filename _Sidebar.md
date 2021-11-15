@@ -2,6 +2,7 @@
   * [Backlog](Backlog)
   * [Inception](Inception)
   * [Sprint1](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/milestone/1)
-    * [Sprint1-Documentacion](Documentacion---Sprint-1)
+    * [Sprint1-Documentación](Documentacion---Sprint-1)
   * [Sprint2](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/milestone/2)
+    * [Sprint2-Documentación](Documentacion---Sprint-2)
   * [Sprint3](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/milestone/3)
