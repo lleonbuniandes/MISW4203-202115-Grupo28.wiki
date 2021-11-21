@@ -1,7 +1,32 @@
+## Acta de reunión de Equipo 28. 15 noviembre reunión 6
+El documento queda accesible para cualquiera con cuenta uniandes
+
+[Link al acta](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EcH8M27eX2VCsvFFqIQzQZYBiMB73T51qMf3hYMzWC198w?e=Uua4sl)
+
+[Link al acta descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7576651/Acta.de.Reunion.de.Grupo.28.-.reunion.6.docx)
+
 ## Acta de reunión de Equipo 28. 08 noviembre reunión 5
 El documento queda accesible para cualquiera con cuenta uniandes
 
-[Link al acta](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EdZwm9djZItPkslfNNWT4-cB_4B-oo52SBwfbM8X3JQzyw?e=SkIhE6)
+[Link al acta](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EdZwm9djZItPkslfNNWT4-cBwSlbC94ri4hHoB6PI9Sm4g?e=OoEwef)
 
 [Link al acta descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7535397/Acta.de.Reunion.de.Grupo.28.-.reunion5.docx)
+
+## Aplicación de micro-optimizaciones
+
+## Perfilacion las historias de usuario
+
+## Pruebas E2E 
+
+## Diseño de arquitectura
+
+### Diagramas de clases
+
+### Diagrama de paquetes
+
+### Diagrama de componentes
+
+## APK
+
+
 
