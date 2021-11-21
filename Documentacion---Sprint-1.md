@@ -5,9 +5,6 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 [Link al acta descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7493889/Acta.de.Reunion.de.Grupo.28.-.reunion.4.docx)
 
-
-
-
 ## Acta de reunión de Equipo 28. 25 octubre reunión 3
 El documento queda accesible para cualquiera con cuenta uniandes
 
@@ -36,6 +33,8 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 [Link artefactos de prueba descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7449728/Artefactos.de.prueba.docx)
 
-
 ## APK
-[Link APK](https://uniandes-my.sharepoint.com/:u:/r/personal/c_loza_uniandes_edu_co/Documents/ingenier%C3%ADa-aplicaciones%20m%C3%B3viles/Sprint%201/app-debug.apk?csf=1&web=1&e=ffQ5gj)
+[Link APK](https://uniandes-my.sharepoint.com/:u:/g/personal/c_loza_uniandes_edu_co/EbpUw2wm_tBAo9DZ-XLOMBsBbpBdbGISe8ucCA6MYb4ERw?e=XYoZRC)
+
+## Retrospectiva Sprint 1
+[Link retrospective daki](https://miro.com/app/board/o9J_ljE5kY8=/?invite_link_id=52961800428)
