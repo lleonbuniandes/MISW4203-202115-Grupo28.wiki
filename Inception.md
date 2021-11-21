@@ -11,3 +11,6 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 ## Prototipo navegable
 https://www.figma.com/proto/uGqGH4kOtKaYnpZVz1VdWK/Vinilos?node-id=1%3A2&scaling=scale-down&page-id=0%3A1
+
+## Retrospectiva
+[Retrospectiva miro](https://miro.com/app/board/o9J_lmwCRd8=/?invite_link_id=738722774971)
