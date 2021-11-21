@@ -5,5 +5,3 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 [Link al acta descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7535397/Acta.de.Reunion.de.Grupo.28.-.reunion5.docx)
 
-## Retrospectiva Sprint 1
-[Link retrospective daki](https://miro.com/app/board/o9J_ljE5kY8=/?invite_link_id=52961800428)
