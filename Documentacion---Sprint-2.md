@@ -22,6 +22,8 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 ### Diagramas de clases
 
+![Diagrama Clase](https://user-images.githubusercontent.com/78827287/142777929-99a8cfbe-d9b0-4928-8ddb-6a1c870e64b2.png)
+
 ### Diagrama de paquetes
 
 ### Diagrama de componentes
