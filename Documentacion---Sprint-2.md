@@ -24,9 +24,9 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 ![Diagrama Clase](https://user-images.githubusercontent.com/78827287/142777929-99a8cfbe-d9b0-4928-8ddb-6a1c870e64b2.png)
 
-### Diagrama de paquetes
-
 ### Diagrama de componentes
+
+![Diagrama Componentes](https://user-images.githubusercontent.com/78827287/142779270-c277b801-f44e-4744-9e04-7eea9f3d104d.png)
 
 ## APK
 
