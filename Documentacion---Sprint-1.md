@@ -36,9 +36,6 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 [Link artefactos de prueba descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7449728/Artefactos.de.prueba.docx)
 
-## Retrospectiva
-[Retrospectiva miro](https://miro.com/app/board/o9J_lmwCRd8=/?invite_link_id=738722774971)
-
 
 ## APK
 [Link APK](https://uniandes-my.sharepoint.com/:u:/r/personal/c_loza_uniandes_edu_co/Documents/ingenier%C3%ADa-aplicaciones%20m%C3%B3viles/Sprint%201/app-debug.apk?csf=1&web=1&e=ffQ5gj)
