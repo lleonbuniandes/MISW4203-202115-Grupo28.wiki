@@ -12,7 +12,9 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 [Link al acta descargable](https://github.com/lleonbuniandes/MISW4203-202115-Grupo28/files/7535397/Acta.de.Reunion.de.Grupo.28.-.reunion5.docx)
 
-## Aplicación de micro-optimizaciones
+## Burn down chart 
+
+![Burn dwon chart](https://user-images.githubusercontent.com/78827287/142798574-22c65cf6-61e2-4e3a-bc30-393b1089b86a.PNG)
 
 ## Perfilación las historias de usuario
 
