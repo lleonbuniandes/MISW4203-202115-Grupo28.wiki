@@ -26,7 +26,7 @@ El documento queda accesible para cualquiera con cuenta uniandes
 app/src/androidTest/java/edu/uniandes/vinilosapp/AlbumesTest.kt
 * Pruebas Artistas 
 app/src/androidTest/java/edu/uniandes/vinilosapp/ArtistasTest.kt
-*Pruebas Coleccionistas 
+* Pruebas Coleccionistas 
 app/src/androidTest/java/edu/uniandes/vinilosapp/ColeccionistasTest.kt
 
 [Video de pruebas manuales](https://www.youtube.com/watch?v=DKNsdZNUuN8)
