@@ -24,8 +24,6 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 [Video de pruebas manuales](https://www.youtube.com/watch?v=DKNsdZNUuN8)
 
-https://youtu.be/DKNsdZNUuN8
-
 ## Diseño de arquitectura
 
 ### Diagramas de clases
