@@ -22,6 +22,10 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 ## Pruebas E2E 
 
+Pruebas Albumes app/src/androidTest/java/edu/uniandes/vinilosapp/AlbumesTest.kt
+Pruebas Artistas app/src/androidTest/java/edu/uniandes/vinilosapp/ArtistasTest.kt
+Pruebas Coleccionistas app/src/androidTest/java/edu/uniandes/vinilosapp/ColeccionistasTest.kt
+
 [Video de pruebas manuales](https://www.youtube.com/watch?v=DKNsdZNUuN8)
 
 ## Diseño de arquitectura
