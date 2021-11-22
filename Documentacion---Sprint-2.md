@@ -28,6 +28,8 @@ Pruebas Coleccionistas app/src/androidTest/java/edu/uniandes/vinilosapp/Coleccio
 
 [Video de pruebas manuales](https://www.youtube.com/watch?v=DKNsdZNUuN8)
 
+[Link estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EdGFqmPtNOxBmTgpOEEnPPABYD78J3TRL-lf1ps82AFgyA?e=a6nSG3)
+
 ## Diseño de arquitectura
 
 ### Diagramas de clases
