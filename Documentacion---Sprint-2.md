@@ -39,6 +39,6 @@ Pruebas Coleccionistas app/src/androidTest/java/edu/uniandes/vinilosapp/Coleccio
 ![Diagrama Componentes](https://user-images.githubusercontent.com/78827287/142779270-c277b801-f44e-4744-9e04-7eea9f3d104d.png)
 
 ## APK
-
+[Descargar APK](https://www.file.io/download/G9Xt5XqdyOUB)
 
 
