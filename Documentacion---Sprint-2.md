@@ -47,4 +47,4 @@ app/src/androidTest/java/edu/uniandes/vinilosapp/ColeccionistasTest.kt
 [Descargar APK](https://github.com/ChristianLoza/upload)
 
 ## Retrospectiva Sprint 2
-[Link retrospective daki](https://miro.com/app/board/o9J_ljE5kY8=/?invite_link_id=52961800428)
+[Link retrospective daki](https://miro.com/app/board/uXjVOfeN9d8=/)
