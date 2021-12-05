@@ -8,3 +8,16 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 [Link al acta](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/Ea6K4_K5gVdNtzQmlsl4UVUBw5sPlR-uKh4sTHCqwGU5xQ?e=aTABgT)
 
+## Diseño de arquitectura
+
+### Diagramas de clases
+
+![Diagrama Clase](https://user-images.githubusercontent.com/78827287/144760379-363f6439-e130-4f3c-b731-935e8543f6c1.png)
+
+### Diagrama de componentes
+
+![Diagrama Componentes](https://user-images.githubusercontent.com/78827287/142779270-c277b801-f44e-4744-9e04-7eea9f3d104d.png)
+
+### Diagrama de paquetes
+
+![Diagrama paquetes](https://user-images.githubusercontent.com/78827287/144760427-ed12ff43-7f1f-46ef-8ebd-bce0c55975db.png)
