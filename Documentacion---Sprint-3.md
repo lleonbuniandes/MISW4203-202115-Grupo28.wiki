@@ -25,4 +25,4 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 ## Perfilación las historias de usuario
 
-[Link perfilación](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EWcJ4_wLGABFmgPXNc7PTGwBodpkZ_EjDRQT3LQy6PpccA?e=lJLILa)
+[Link perfilación](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/ESq1icvHafJGjxfJxMAQr-UB5lJvlGl9oIj6ixu7-3PFxQ?e=VxWnpb)
