@@ -32,7 +32,7 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 ## Burn down chart 
 
-![Burn dwon chart](https://user-images.githubusercontent.com/78827287/144785802-0c908c2a-df50-4c88-a2ac-87c84510c0e3.png)
+![Burn dwon chart](https://user-images.githubusercontent.com/78827287/144788291-65120cef-7039-45b4-8653-ed16792539a4.png)
 
 ##Reflexión
 
