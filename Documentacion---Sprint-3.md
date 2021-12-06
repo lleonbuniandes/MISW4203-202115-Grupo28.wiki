@@ -38,6 +38,17 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 [Link perfilación](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/ESq1icvHafJGjxfJxMAQr-UB5lJvlGl9oIj6ixu7-3PFxQ?e=VxWnpb)
 
+## Microoptimizaciones
+
+- Removido ViewModelFactory y sustitudo por by Views()
+- Se eliminó clases y servicio sin uso (UploadFile)
+- Se eliminó clases respuesta  de modelo del servicio consumido por retrofit 2.0
+- Se eliminaron variables dentro inicializadas dentro de iteraciones
+- Se agregó OnConflictStrategy para prevenir problemas durante la creación de los DAO
+- Se agregó la cláusula order by para obtener útlimos resultados guardados
+- Se agregó una la clase CommonUtil para la prevención de crear variables con el mismo valor
+- Se utiliza el método fallbackToDestructiveMigration
+
 ## APK
 [Descargar APK](https://uniandes-my.sharepoint.com/:u:/g/personal/c_loza_uniandes_edu_co/EcWXFiA0n_BOvB2Z694f4q8BobIUd-YIgtmPtYW9d3dEHA?e=jxcR3h)
 
