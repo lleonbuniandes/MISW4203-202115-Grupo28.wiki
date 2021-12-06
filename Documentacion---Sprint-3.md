@@ -30,6 +30,9 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 [Resultado de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/m_ninos_uniandes_edu_co/EZTk-VaWtJxNu5tnpfbM9C8BXp25lntsNKMJ8sf7xRxlyg?e=kHmUBc)
 
+[Resultado pruebas E2E](https://youtu.be/mWR4UAWjRT4)
+
+
 ## Burn down chart 
 
 ![Burn dwon chart](https://user-images.githubusercontent.com/78827287/144788291-65120cef-7039-45b4-8653-ed16792539a4.png)
