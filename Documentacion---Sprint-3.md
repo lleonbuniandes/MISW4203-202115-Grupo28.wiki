@@ -22,6 +22,9 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 ![Diagrama paquetes](https://user-images.githubusercontent.com/78827287/144760427-ed12ff43-7f1f-46ef-8ebd-bce0c55975db.png)
 
+## Estrategia de pruebas
+
+[Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EdGFqmPtNOxBmTgpOEEnPPABYD78J3TRL-lf1ps82AFgyA?e=RK233d)
 
 ## Perfilación las historias de usuario
 
