@@ -48,6 +48,9 @@ El documento queda accesible para cualquiera con cuenta uniandes
 - Se agregó la cláusula order by para obtener útlimos resultados guardados
 - Se agregó una la clase CommonUtil para la prevención de crear variables con el mismo valor
 - Se utiliza el método fallbackToDestructiveMigration
+- Se adecua el mínimo tamaño segun sugerencias del editor "This item's height is 24dp. Consider making the height of this touch target 48dp or larger." para dejar valores visibles en todos los dispositivos
+- Se crean el archivo strings.xml para hacer uso de variables de texto y no repetir código
+- Se eliminan importaciones no usadas 
 
 ## APK
 [Descargar APK](https://uniandes-my.sharepoint.com/:u:/g/personal/c_loza_uniandes_edu_co/EcWXFiA0n_BOvB2Z694f4q8BobIUd-YIgtmPtYW9d3dEHA?e=jxcR3h)
