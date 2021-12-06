@@ -26,6 +26,10 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/EdGFqmPtNOxBmTgpOEEnPPABYD78J3TRL-lf1ps82AFgyA?e=RK233d)
 
+## Resultado de Estrategia de pruebas
+
+[Resultado de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/m_ninos_uniandes_edu_co/EZTk-VaWtJxNu5tnpfbM9C8BXp25lntsNKMJ8sf7xRxlyg?e=kHmUBc)
+
 ## Perfilación las historias de usuario
 
 [Link perfilación](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/ESq1icvHafJGjxfJxMAQr-UB5lJvlGl9oIj6ixu7-3PFxQ?e=VxWnpb)
