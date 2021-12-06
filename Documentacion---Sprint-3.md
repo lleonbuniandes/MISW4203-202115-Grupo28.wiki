@@ -30,6 +30,10 @@ El documento queda accesible para cualquiera con cuenta uniandes
 
 [Resultado de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/m_ninos_uniandes_edu_co/EZTk-VaWtJxNu5tnpfbM9C8BXp25lntsNKMJ8sf7xRxlyg?e=kHmUBc)
 
+## Burn down chart 
+
+![Burn dwon chart](https://user-images.githubusercontent.com/78827287/144785802-0c908c2a-df50-4c88-a2ac-87c84510c0e3.png)
+
 ## Perfilación las historias de usuario
 
 [Link perfilación](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/ESq1icvHafJGjxfJxMAQr-UB5lJvlGl9oIj6ixu7-3PFxQ?e=VxWnpb)
