@@ -26,3 +26,6 @@ El documento queda accesible para cualquiera con cuenta uniandes
 ## Perfilación las historias de usuario
 
 [Link perfilación](https://uniandes-my.sharepoint.com/:w:/g/personal/c_loza_uniandes_edu_co/ESq1icvHafJGjxfJxMAQr-UB5lJvlGl9oIj6ixu7-3PFxQ?e=VxWnpb)
+
+## Retrospectiva Sprint 3
+[Link retrospective daki](https://miro.com/app/board/uXjVOdRiEvk=/?invite_link_id=573489362472)
